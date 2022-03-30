@@ -86,12 +86,9 @@
 ## 3️⃣ 기술에 대한 참고 문헌
 
 > QueryDsl 활용 원리
-> 
-> 
-> [](https://velog.io/@youngerjesus/%EC%9A%B0%EC%95%84%ED%95%9C-%ED%98%95%EC%A0%9C%EB%93%A4%EC%9D%98-Querydsl-%ED%99%9C%EC%9A%A9%EB%B2%95)
+> [Querydsl 활용 원리](https://velog.io/@youngerjesus/%EC%9A%B0%EC%95%84%ED%95%9C-%ED%98%95%EC%A0%9C%EB%93%A4%EC%9D%98-Querydsl-%ED%99%9C%EC%9A%A9%EB%B2%95)
 > 
 > QueryDsl 활용 방법
-> 
 > [[Querydsl] 튜플이나 DTO로 결과 반환하기](https://doing7.tistory.com/129)
 > 
 <br>
