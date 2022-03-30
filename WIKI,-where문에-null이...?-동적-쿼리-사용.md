@@ -1,3 +1,4 @@
+![querydsl](https://user-images.githubusercontent.com/84774696/160905081-e65a0651-9612-4567-a1fd-98fabc42dcaa.png)
 <br>
 
 ### 1️⃣ &nbsp; 프로젝트에서의 동적 쿼리 사용의 이유
@@ -9,9 +10,6 @@
 >위 방법은 올바른 방법이 아니라는 판단에 동적 쿼리를 사용하고자 하였다.
 >
 >Springboot에서 효과적으로 동적쿼리를 사용하려는데 JPA Module 중 BooleanExpress를 사용할 수 있는 querydsl을 사용하였다.
-
-
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/080beb12-27b1-4c69-916e-d2936f5f01ba/Untitled.png)
 <br>
 
 ### 2️⃣ &nbsp; 동적 쿼리 활용 방안
