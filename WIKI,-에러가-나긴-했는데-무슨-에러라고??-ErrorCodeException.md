@@ -19,7 +19,7 @@
 > 
 <br>
 
-![스크린샷 2022-03-31 오전 1.48.29.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0a69c7e1-d2d0-43c9-aaf0-c2170c6cba69/스크린샷_2022-03-31_오전_1.48.29.png)
+![error](https://user-images.githubusercontent.com/84774696/160905279-0202c3f7-956f-49b0-90ac-9f39e0582db8.png)
 <br>
 
 
