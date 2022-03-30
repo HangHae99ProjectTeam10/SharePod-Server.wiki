@@ -1,5 +1,5 @@
 ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/030860a1-1513-4412-aca5-32ccb88d5772/Untitled.png)
-
+<br>
 ### 1️⃣ &nbsp; 프로젝트에서의 JWT 토큰과 Request에서의 user 정보의 일치 확인 과정의 사용 이유
 
 >프로젝트에 있어 회원의 권한이 필요한 경우가 많아 로그인의 기능이 필수적으로 필요하다.
@@ -8,6 +8,7 @@
 >이 과정에서 사용자에게 받은 토큰의 정보와 Request에서의 제공해주는 user의 정보가 일치함을 판단해야한다고 생각하였다.
 ><br>그 이유로는 Request로 데이터를 주고 받을 시에는 탈취가 일어날 가능성이 높고 이로 인한 사용자의 피해가 존재할 수 있을 것이라 판단하였다.
 ><br>→ 위와 같은 문제 상황을 겪으면서 판단하기로 JWT 토큰을 통해 받은 정보와 Request를 통해 받은 정보의 일치가 되어야지만 실제 service 로직을 수행할 수 있도록 설계하였다.
+<br>
 
 ### 2️⃣ &nbsp;  JWT 활용 방안
 
@@ -21,6 +22,7 @@
 
 
 ![스크린샷 2022-03-30 오후 10.24.15.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/17d540a6-72db-4b89-9559-0421ab13b8a2/스크린샷_2022-03-30_오후_10.24.15.png)
+<br>
 
 ### 3️⃣ &nbsp;  기술에 대한 참고 문헌
 
@@ -50,6 +52,7 @@
 ><br>(https://ws-pace.tistory.com/87?category=964036)
 ><br>[spring security + JWT 로그인 기능 파헤치기 - 1]
 ><br>(https://wildeveloperetrain.tistory.com/57)
+<br>
 
 ### 4️⃣ &nbsp;  기술의 장점
 
@@ -60,7 +63,7 @@
 ><br>정보가 조작되지는 않았는지 검증 가능하기에 사용하였다.
 >REST 서비스로 제공 가능하다는 점이 장점입니다.
 >
-
+<br>
 
 ### 5️⃣ &nbsp;  기술의 단점
 
@@ -70,7 +73,7 @@
 >Payload 인코딩이 단점입니다. 
 >Payload 자체가 암호화 되 것이 아니라 base64로 인코딩 된 것으로 중간에 payload를 탈취하여 디코딩하면 데이터를 볼 수 있으므로 
 ><br>중요 데이터를 payload를 넣지 않아야합니다.
-
+<br>
 
 ### 6️⃣ &nbsp; 추가적 방안은?
 
