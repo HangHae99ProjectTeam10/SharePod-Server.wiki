@@ -38,14 +38,14 @@
 
 ## Notice
 <div align="center">
-
+<img src="https://user-images.githubusercontent.com/97426034/161002256-ac1f18c6-9ad7-46e1-81f0-88cbb11ba2e9.png" weight="50" height="219">
 </div
 <br>
 <br>
 
 ## Chat
 <div align="center">
-
+<img src="https://user-images.githubusercontent.com/97426034/161003241-32f84887-f793-4aee-ba08-283d506425f3.png" weight="100" height="500">
 </div
 <br>
 <br>
