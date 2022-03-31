@@ -39,11 +39,13 @@
 ## Notice
 <div align="center">
 
+</div
 <br>
 <br>
 
 ## Chat
 <div align="center">
 
+</div
 <br>
 <br>
