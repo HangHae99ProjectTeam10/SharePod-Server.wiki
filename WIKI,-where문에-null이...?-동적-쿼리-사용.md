@@ -1,4 +1,8 @@
+ <div align="center">
+
 ![querydsl](https://user-images.githubusercontent.com/84774696/160905081-e65a0651-9612-4567-a1fd-98fabc42dcaa.png)
+
+</div>
 <br>
 
 ### 1️⃣ &nbsp; 프로젝트에서의 동적 쿼리 사용의 이유
