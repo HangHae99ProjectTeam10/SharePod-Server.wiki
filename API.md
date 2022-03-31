@@ -24,15 +24,26 @@
 
 ## Reservation
 <div align="center">
- <img src="https://user-images.githubusercontent.com/97426034/160890878-3f55b74a-6265-47c5-8707-29af76962342.png" weight="110" height="370">
+ <img src="https://user-images.githubusercontent.com/97426034/160992726-23277b21-e5d9-4a0d-93ad-197c4c7303dc.png" weight="110" height="370">
 </div
 <br>
 <br>
 
 ## Authentication
 <div align="center">
- <img src="" weight="110" height="370">
+ <img src="https://user-images.githubusercontent.com/97426034/160992858-3af26c4c-51df-49ac-9e33-170c85aa48fb.png" weight="100" height="544">
 </div
 <br>
 <br>
 
+## Notice
+<div align="center">
+
+<br>
+<br>
+
+## Chat
+<div align="center">
+
+<br>
+<br>
