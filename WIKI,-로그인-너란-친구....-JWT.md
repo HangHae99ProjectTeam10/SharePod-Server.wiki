@@ -1,12 +1,11 @@
 <div align="center">
 
- <img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/030860a1-1513-4412-aca5-32ccb88d5772/Untitled.png">
-
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/030860a1-1513-4412-aca5-32ccb88d5772/Untitled.png)
+<img src = "https://user-images.githubusercontent.com/84774696/161273416-d0c81a06-51cf-4a01-ae43-f81be8df4986.png">
 
 </div>
 
 <br>
+
 ### 1️⃣ &nbsp; 프로젝트에서의 JWT 토큰과 Request에서의 user 정보의 일치 확인 과정의 사용 이유
 
 >프로젝트에 있어 회원의 권한이 필요한 경우가 많아 로그인의 기능이 필수적으로 필요하다.
@@ -28,7 +27,13 @@
 ><br>실제 토큰 혹은 RequestBody가 둘 중 하나만 탈취 당했을 시에도 충분히 에러 핸들링이 가능하기에 JWT 토큰을 활용하였다.
 
 
-![스크린샷 2022-03-30 오후 10.24.15.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/17d540a6-72db-4b89-9559-0421ab13b8a2/스크린샷_2022-03-30_오후_10.24.15.png)
+<div align="center">
+
+<img src = "https://user-images.githubusercontent.com/84774696/161273952-16f1151c-4a2f-44a5-960b-6c3f224b3e19.png" width="700px">
+
+
+</div>
+
 <br>
 
 ### 3️⃣ &nbsp;  기술에 대한 참고 문헌
