@@ -1,4 +1,11 @@
+<div align="center">
+
+ <img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/030860a1-1513-4412-aca5-32ccb88d5772/Untitled.png">
+
 ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/030860a1-1513-4412-aca5-32ccb88d5772/Untitled.png)
+
+</div>
+
 <br>
 ### 1️⃣ &nbsp; 프로젝트에서의 JWT 토큰과 Request에서의 user 정보의 일치 확인 과정의 사용 이유
 
