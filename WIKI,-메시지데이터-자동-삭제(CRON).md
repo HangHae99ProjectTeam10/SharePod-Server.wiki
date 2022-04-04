@@ -8,7 +8,7 @@
 > 보통 메신저의 경우 일정 기간이 지나게 되면 해당 데이터를 삭제해주게 된다. 현재는 메시지의 양이 많지 않아, 기간을 한달로 잡고, 한달이 지난 메시지의 경우 DB에서 삭제해주게 된다. Scheduler기능의 CRON을 통해서 매일 새벽 3시에, 현재 시간을 기준으로 한달이 지난 데이터들을 삭제해둔다. Application에는 @EnableScheduling을 추가시켜준다.
 > 
 
-```
+```java
 @Component
 @Service
 @RequiredArgsConstructor
@@ -23,7 +23,7 @@ public class MessageScheduler {
     }
 }
 ```
-```
+```java
 @EnableJpaAuditing //시간 자동 변경 가능하게
 @EnableScheduling // 특정 시간에 발동됨
 @SpringBootApplication //스프링 부트 어플
