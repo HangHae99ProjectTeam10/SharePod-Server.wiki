@@ -1,10 +1,14 @@
- <div align="center">
+ 
 
-![image](https://user-images.githubusercontent.com/84774696/161274442-4c21d828-e479-4d1b-8846-93a76ccf9af5.png)
+<div align="center">
+
+![awss3wiki](https://user-images.githubusercontent.com/84774696/161593949-6caad666-f544-4388-a69a-3f7816bb73fa.png)
+
 
 
 </div>
 <br>
+
 
 
 ### 1️⃣ &nbsp;  프로젝트에서의 S3 파일 업로드의 사용 이유
