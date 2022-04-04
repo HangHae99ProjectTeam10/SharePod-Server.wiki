@@ -33,6 +33,7 @@
 >
 >S3에 업로드할 때, 주의 사항으로는 파일의 명칭이 같다면 중복될 수 있다는 문제점을 파악한 후, UUID를 활용하여 파일의 이름을 암호화 및 분류할 수 있게 되었다.
 > 
+> 활용 부분: https://github.com/HangHae99ProjectTeam10/SharePod-Server/blob/main/src/main/java/com/spring/sharepod/v1/service/AwsS3Service.java
 <br>
 
 ### 3️⃣ &nbsp; 기술에 대한 참고 문헌
