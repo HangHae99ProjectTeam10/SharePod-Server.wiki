@@ -1,10 +1,11 @@
+<br> 
+
 <div align="center">
 
-<img src = "https://user-images.githubusercontent.com/84774696/161273416-d0c81a06-51cf-4a01-ae43-f81be8df4986.png">
+![스크린샷 2022-04-05 오전 2 38 05](https://user-images.githubusercontent.com/84774696/161600371-a4fdbf52-a1c4-4099-bb66-3cfc223cfe8c.png)
 
 </div>
 
-<br>
 
 ### 1️⃣ &nbsp; 프로젝트에서의 JWT 토큰과 Request에서의 user 정보의 일치 확인 과정의 사용 이유
 
@@ -25,6 +26,7 @@
 >
 >또한 Request를 통해 받아온 사용자의 데이터와 토큰을 통해 전달한 사용자의 데이터가 일치하는지 2차적인 확인을 통하여 
 ><br>실제 토큰 혹은 RequestBody가 둘 중 하나만 탈취 당했을 시에도 충분히 에러 핸들링이 가능하기에 JWT 토큰을 활용하였다.
+> 활용 부분: https://github.com/HangHae99ProjectTeam10/SharePod-Server/tree/main/src/main/java/com/spring/sharepod/jwt
 
 
 <div align="center">
