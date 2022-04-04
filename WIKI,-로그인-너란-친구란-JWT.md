@@ -93,5 +93,5 @@
 
 
 >추가적으로 Redis를 활용하여 Refresh Token 같은 accessToken이 만료되었을 경우, 재발급을 해주기 위하여 자주 변동되지 않고 유저당 하나씩 가지고 있는 key의 경우
->인 메모리 DB인 Redis를 이용하여 인원당 하나의 key(username):value(refreshToken)을 이용하여 보다 
-><br>빠르게 refreshToken을 찾고 이로 인해 accessToken을 재발급 해주는 과정을 진행할 수 있게 되었다.
+>인 메모리 DB인 Redis를 이용하여 인원당 하나의 key(username):value(refreshToken)을 이용하여 
+><br> 보다  빠르게 refreshToken을 찾고 이로 인해 accessToken을 재발급 해주는 과정을 진행할 수 있게 되었다.
