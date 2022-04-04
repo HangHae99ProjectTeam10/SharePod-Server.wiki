@@ -26,7 +26,8 @@
 >
 >또한 Request를 통해 받아온 사용자의 데이터와 토큰을 통해 전달한 사용자의 데이터가 일치하는지 2차적인 확인을 통하여 
 ><br>실제 토큰 혹은 RequestBody가 둘 중 하나만 탈취 당했을 시에도 충분히 에러 핸들링이 가능하기에 JWT 토큰을 활용하였다.
-> 활용 부분: https://github.com/HangHae99ProjectTeam10/SharePod-Server/tree/main/src/main/java/com/spring/sharepod/jwt
+>
+><br> 활용 부분: https://github.com/HangHae99ProjectTeam10/SharePod-Server/tree/main/src/main/java/com/spring/sharepod/jwt
 
 
 <div align="center">
@@ -85,8 +86,8 @@
 >self-contained: 토큰 자체에 정보를 담고 있다는 점이 단점입니다.
 >
 >Payload 인코딩이 단점입니다. 
->Payload 자체가 암호화 되 것이 아니라 base64로 인코딩 된 것으로 중간에 payload를 탈취하여 디코딩하면 데이터를 볼 수 있으므로 
-><br>중요 데이터를 payload를 넣지 않아야합니다.
+>Payload 자체가 암호화 되 것이 아니라 base64로 인코딩 된 것으로 중간에 payload를 탈취하여
+><br>디코딩하면 데이터를 볼 수 있으므로 중요 데이터를 payload를 넣지 않아야합니다.
 <br>
 
 ### 6️⃣ &nbsp; 추가적 방안은?
