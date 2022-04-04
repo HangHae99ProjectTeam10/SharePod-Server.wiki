@@ -20,7 +20,7 @@
 ><br>HttpStatue나 ErrorCode의 지정한 텍스트, msg들은 한 번에 프론트에게 전달이 가능한 방식으로
 활용하였다.
 > 
-> 활용 
+> 활용 부분: https://github.com/HangHae99ProjectTeam10/SharePod-Server/tree/main/src/main/java/com/spring/sharepod/exception/CommonError
 <br>
 
 ![error](https://user-images.githubusercontent.com/84774696/160905279-0202c3f7-956f-49b0-90ac-9f39e0582db8.png)
