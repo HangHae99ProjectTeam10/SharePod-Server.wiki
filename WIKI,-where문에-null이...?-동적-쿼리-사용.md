@@ -1,6 +1,6 @@
  <div align="center">
 
-![querydsl](https://user-images.githubusercontent.com/84774696/160905081-e65a0651-9612-4567-a1fd-98fabc42dcaa.png)
+![스크린샷 2022-04-05 오전 3 09 41](https://user-images.githubusercontent.com/84774696/161605349-866cef21-068a-4719-8472-13a05a19cb36.png)
 
 </div>
 <br>
@@ -79,6 +79,8 @@
 > 
 > 수많은 쿼리문들을 단 하나의 쿼리문으로 문제를 해결하였다.
 > 
+>
+> 활용 부분: https://github.com/HangHae99ProjectTeam10/SharePod-Server/blob/main/src/main/java/com/spring/sharepod/v1/repository/Board/BoardRepositoryImpl.java
 <br>
 
 ### 3️⃣ &nbsp; 기술에 대한 참고 문헌
