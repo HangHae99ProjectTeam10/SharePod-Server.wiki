@@ -1,5 +1,8 @@
+<div align="center">
 
-![image](https://user-images.githubusercontent.com/84774696/160901476-2c612e27-1324-4a1d-be0b-da61a0b0bb15.png)
+![image](https://user-images.githubusercontent.com/84774696/161598647-00320961-c0ff-41f8-b007-e719dce5568b.png)
+
+</div>
 <br>
 
 ### 1️⃣ &nbsp; 프로젝트에서의 에러 핸들링 사용 이유
@@ -17,6 +20,7 @@
 ><br>HttpStatue나 ErrorCode의 지정한 텍스트, msg들은 한 번에 프론트에게 전달이 가능한 방식으로
 활용하였다.
 > 
+> 활용 
 <br>
 
 ![error](https://user-images.githubusercontent.com/84774696/160905279-0202c3f7-956f-49b0-90ac-9f39e0582db8.png)
