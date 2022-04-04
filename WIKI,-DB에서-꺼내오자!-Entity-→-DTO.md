@@ -1,3 +1,11 @@
+<div align="center">
+
+![image](https://user-images.githubusercontent.com/84774696/161602168-efd0b507-9116-4640-916d-c57efc2efc3a.png)
+
+</div>
+
+<br>
+
 
 ### 1️⃣ &nbsp; 프로젝트에서의 반환되는 형태를 Entity class에서 DTO의 형태로 바꾼 이유
 
@@ -83,6 +91,9 @@
 >     }
 > ```
 > 
+>
+> 활용 부분: https://github.com/HangHae99ProjectTeam10/SharePod-Server/tree/main/src/main/java/com/spring/sharepod/v1/repository
+
 <br>
 
 ### 3️⃣ &nbsp; 기술에 대한 참고 문헌
