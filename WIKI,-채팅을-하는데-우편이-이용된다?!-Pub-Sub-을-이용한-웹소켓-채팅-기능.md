@@ -1,3 +1,13 @@
+ 
+
+<div align="center">
+
+![awss3wiki](https://user-images.githubusercontent.com/59475849/161713664-7347d68f-e5b8-4715-9df3-b4ac0647c719.png)
+
+
+
+</div>
+<br>
 
 ### 1️⃣ &nbsp; 웹소켓 채팅에서 pub/sub 구조를 사용한 이유
 
